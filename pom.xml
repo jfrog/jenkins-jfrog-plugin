@@ -277,6 +277,12 @@
                 <artifactId>javax.annotation-api</artifactId>
                 <version>1.3.2</version>
             </dependency>
+            <!-- Pinned above the 1.17.1 that jenkins-core 2.479.3 brings in (provided scope), which is blocked by curation. -->
+            <dependency>
+                <groupId>commons-codec</groupId>
+                <artifactId>commons-codec</artifactId>
+                <version>1.18.0</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
     <repositories>
